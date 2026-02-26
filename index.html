@@ -1,107 +1,208 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
-    <header>
+  <header>
+    <div id="header-left">
+      <h1>Uber</h1>
+      <ul>
+        <li><a href="">Ride</a></li>
+        <li><a href="">Drive</a></li>
+        <li><a href="">Business</a></li>
+        <li><a href="">About</a></li>
+      </ul>
+    </div>
+    <div id="header-right">
+      <ul>
+        <li><a href=""><span><i class="fa fa-globe" aria-hidden="true"></i></span>EN</a></li>
+        <li><a href="">Help</a></li>
+        <li><a href="">Login</a></li>
+      </ul>
+      <button>Sign up</button>
+    </div>
+  </header>
+  <nav>
+    <h1>Ride</h1>
+    <ul>
+      <li><a href="">Request a ride</a></li>
+      <li><a href="">Reserve a ride</a></li>
+      <li><a href="">See prices</a></li>
+      <li><a href="">Explore ride options</a></li>
+      <li><a href="">Airport rides</a></li>
+    </ul>
+  </nav>
+  <section id="hero-section">
+    <div id="hero-section-left" class="hero-box">
+      <p><span><i class="fa fa-map-marker" aria-hidden="true"></i></span>Vadodara, IN
+      <span><a href="">Change city</a></span></p>
+      <h1>Request a ride for now or later</h1>
+      <p><span><i class="fa fa-tag" aria-hidden="true"></i></span>upto 50% off your first 5 uber rides. T&Cs apply.*<br>*Valid within 15 days of signup.</p>
+      <div claa="hero-location">
+        
+        <div class="Pickup-hero"><span class="Pickup-sp"><i class="fa fa-circle-o" aria-hidden="true"></i></span><input type="text" placeholder="Pickup location"></div>
+        <div class="mid-hero"> 
 
-        <div class ="left-header">
-            <img src="https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-01-09/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/logos/dd6b162f-1a32-456a-9cfe-897231c7763c/4345ea78-053c-46d2-b11e-09adaef973dc/Netflix_Logo_PMS.png" alt="">
-        <ul>
-           <li><a href="">Home</a></li>
-           <li><a href="">Shows</a></li>
-           <li><a href="">Movies</a></li>
-           <li><a href="">Games</a></li>
-           <li><a href="">New & Popular</a></li>
-           <li><a href="">My List</a></li>
-           <li><a href="">Browse by Languages</a></li>
-        </ul>
         </div>
+        <div class="dropoff-hero"><span class="dropoff-sp"><i class="fa fa-stop-circle-o" aria-hidden="true"></i></span><input type="text" placeholder="Dropoff location"></div>
+      </div>
+      
+      <div><button class="primary-button btn">See prices</button></div>
+      
+      <div><button  class="secondary-button btn">Schedule for later</button></div>
+      </div>
+    
+    <div id="hero-section-right" class="hero-box">
+      <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2144/height=2144/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n" alt="" style="width:500px;height:500px;border-radius: 10px;">
+    </div>
+  </section>
+  <section id="sug-section">
+    <div>
+    <h1>Suggestions</h1>
+    <div id="sub-super-box">
+    <div class="sug-box">
+      <div class="">
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/intercity.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt=""></div>
+    </div>
+    </div>
+    </div>
+  </section>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="uber.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <header>
+    <div id="header-left">
+      <h1>Uber</h1>
+      <ul>
+        <li><a href="">Ride</a></li>
+        <li><a href="">Drive</a></li>
+        <li><a href="">Business</a></li>
+        <li><a href="">About</a></li>
+      </ul>
+    </div>
+    <div id="header-right">
+      <ul>
+        <li><a href=""><span><i class="fa fa-globe" aria-hidden="true"></i></span>EN</a></li>
+        <li><a href="">Help</a></li>
+        <li><a href="">Login</a></li>
+      </ul>
+      <button>Sign up</button>
+    </div>
+  </header>
+  <nav>
+    <h1>Ride</h1>
+    <ul>
+      <li><a href="">Request a ride</a></li>
+      <li><a href="">Reserve a ride</a></li>
+      <li><a href="">See prices</a></li>
+      <li><a href="">Explore ride options</a></li>
+      <li><a href="">Airport rides</a></li>
+    </ul>
+  </nav>
+  <section id="hero-section">
+    <div id="hero-section-left" class="hero-box">
+      <p><span><i class="fa fa-map-marker" aria-hidden="true"></i></span>Vadodara, IN
+      <span><a href="">Change city</a></span></p>
+      <h1>Request a ride for now or later</h1>
+      <p><span><i class="fa fa-tag" aria-hidden="true"></i></span>upto 50% off your first 5 uber rides. T&Cs apply.*<br>*Valid within 15 days of signup.</p>
+      <div claa="hero-location">
+        
+        <div class="Pickup-hero"><span class="Pickup-sp"><i class="fa fa-circle-o" aria-hidden="true"></i></span><input type="text" placeholder="Pickup location"></div>
+        <div class="mid-hero"> 
 
-
-        <div class ="right-header">
-            <li><a href=""><i class="fa fa-search" aria-hidden="true"></i></a></li>
-            <li><a href="">Movies</a></li>
-            <li><a href=""><i class="fa fa-bell-o" aria-hidden="true"></i></a></li>
         </div>
-
-    </header>
-      <section class="hero">
-            <div class="main-hero">
-            <div class="upper-hero">
-                <h1>Stranger Things</h1>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto consectetur voluptatibus animi nemo necessitatibus iure.</p>
-
-                <div>
-                <button class="btn primary-btn"><span><i class="fa fa-play" aria-hidden="true"></i></span>Play</button>
-                <button class="btn info-btn"><span><i class="fa fa-info-circle" aria-hidden="true"></i></span>More Info</button>
-                </div>
-
-                <p></p>
-
-                </div>
-            <video src="./strangerthings.mp4" autoplay loop muted></video>
-            </div>
-        </section>
-        <section class="scroll-section">
-            <h1>MY LIST</h1>
-            <div class="scroll-main">
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-            </div>
-        </section>
-
-        <section class="scroll-section">
-            <h1>TRENDING NOW</h1>
-            <div class="scroll-main">
-                <div class="box">
-                    <img src="https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQfc6c-octy5l66afBZdbzFE1SbWWmvIdGp1pRtECqrP35hVJzH39gBHj6cTR0rg6AqqnERPyXYDG8RpfT9x-EEuCoJC2pXMMtiOUn0E_fZegy2iVqxGIQeqx4hz72_zUtfNomIn0zqO3J-npnF5895Bl.jpg?r=32f" alt="" width="250px" height="150px">
-                </div>
-                <div class="box">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDtnVrK0B4HENqU4ZHlOFOnCkw9SP6CILXuw&s" alt="" width="250px" height="150px">
-                </div>
-                <div class="box">
-                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2025/09/01714971_poster_w780.jpg?q=70&fit=contain&w=480&dpr=1" alt=""width="250px" height="150px">
-                </div>
-                <div class="box">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH2N-afhaeoOm8aFIgWcIYMMVx81hoApiD6A&s" alt=""width="250px" height="150px">
-                </div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-            </div>
-        </section>
-
-        <section class="scroll-section">
-            <h1>Popular in Netflix</h1>
-            <div class="scroll-main">
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-                <div class="box"></div>
-            </div>
-        </section>
+        <div class="dropoff-hero"><span class="dropoff-sp"><i class="fa fa-stop-circle-o" aria-hidden="true"></i></span><input type="text" placeholder="Dropoff location"></div>
+      </div>
+      
+      <div><button class="primary-button btn">See prices</button></div>
+      
+      <div><button  class="secondary-button btn">Schedule for later</button></div>
+      </div>
+    
+    <div id="hero-section-right" class="hero-box">
+      <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2144/height=2144/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n" alt="" style="width:500px;height:500px;border-radius: 10px;">
+    </div>
+  </section>
+  <section id="sug-section">
+    <div>
+    <h1>Suggestions</h1>
+    <div id="sub-super-box">
+    <div class="sug-box">
+      <div class="">
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/intercity.png" alt=""></div>
+    </div>
+    <div class="sug-box">
+      <div>
+        <h3>Ride</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione delectus quidem mollitia fuga reprehenderit quos cumque accusantium illo deleniti laboriosam, ipsum facere inventore voluptatem repellendus?</p>
+        <button>Details</button>
+      </div>
+      <div><img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt=""></div>
+    </div>
+    </div>
+    </div>
+  </section>
 </body>
 </html>
